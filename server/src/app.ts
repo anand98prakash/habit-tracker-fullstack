@@ -9,10 +9,20 @@ import { errorHandler } from './middleware/error.middleware.js';
 export function createApp(): Express {
   const app = express();
 
-  app.use(cors({
-    origin: process.env.CLIENT_URL || '*',
-    credentials: true,
-  }));
+  // app.use(cors({
+  //   origin: process.env.CLIENT_URL || '*',
+  //   credentials: true,
+  // }));
+
+
+  app.use(
+    cors({
+      origin: [
+        "http://localhost:5173",
+        "https://habit-tracker-frontend-z0wf.onrender.com",
+      ],
+    }),
+  );
 
   app.use(express.json());
 
