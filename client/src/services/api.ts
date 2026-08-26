@@ -1,10 +1,13 @@
 import axios from 'axios';
 import { AuthResponse, User, Habit, CheckIn } from '../types';
 
+// const api = axios.create({
+//   baseURL: '/api',
+
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: "https://habit-tracker-6kos.onrender.com/api",
   headers: {
-    'Content-Type': 'application/json',
+    "Content-Type": "application/json",
   },
 });
 
