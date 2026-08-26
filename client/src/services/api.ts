@@ -4,8 +4,16 @@ import { AuthResponse, User, Habit, CheckIn } from '../types';
 // const api = axios.create({
 //   baseURL: '/api',
 
+// const api = axios.create({
+//   baseURL: "https://habit-tracker-6kos.onrender.com/api",
+//   headers: {
+//     "Content-Type": "application/json",
+//   },
+// });
+
+
 const api = axios.create({
-  baseURL: "https://habit-tracker-6kos.onrender.com/api",
+  baseURL: import.meta.env.VITE_API_URL || "/api",
   headers: {
     "Content-Type": "application/json",
   },
